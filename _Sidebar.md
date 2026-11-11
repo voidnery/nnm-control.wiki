@@ -1,0 +1,31 @@
+**Русский**
+
+- [NNM-Control](ru-Home)
+- [Начало работы](ru-Getting-started)
+- [Серверы и агенты](ru-Servers-and-agents)
+- [Потоки: настройки, транскодеры, категории, функции](ru-Stream-settings)
+- [Плейлисты](ru-Playlists)
+- [Раздача и LL-HLS](ru-Distribution-and-LL-HLS)
+- [Дашборд и логи](ru-Dashboard-and-logs)
+- [Доступ: пользователи, роли, аудит](ru-Access)
+- [События и реакции](ru-Events-and-reactions)
+- [API](ru-API)
+- [Webhooks](ru-Webhooks)
+- [Справочник API](ru-API-reference)
+- [Если что-то не так](ru-Troubleshooting)
+
+**English**
+
+- [NNM-Control](en-Home)
+- [Getting started](en-Getting-started)
+- [Servers and agents](en-Servers-and-agents)
+- [Streams: settings, transcoders, categories, functions](en-Stream-settings)
+- [Playlists](en-Playlists)
+- [Distribution and LL-HLS](en-Distribution-and-LL-HLS)
+- [Dashboard and logs](en-Dashboard-and-logs)
+- [Access: users, roles, audit](en-Access)
+- [Events and reactions](en-Events-and-reactions)
+- [API](en-API)
+- [Webhooks](en-Webhooks)
+- [API reference](en-API-reference)
+- [Troubleshooting](en-Troubleshooting)
